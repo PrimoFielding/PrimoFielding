@@ -1,16 +1,17 @@
-## Hi there 👋
+<!-- profile:generated -->
+# Hi, I'm PrimoFielding
 
-<!--
-**PrimoFielding/PrimoFielding** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Building small tools and services with PrimoFielding.
 
-Here are some ideas to get you started:
+### Projects
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+| Repository | Description | Language |
+|---|---|---|
+| [cli-tailwind](https://github.com/PrimoFielding/cli-tailwind) | tailwind project | - |
+
+<img src="https://streak-stats.demolab.com?user=PrimoFielding&theme=radical&hide_border=true" height="150" />
+
+<img src="https://github-readme-stats.vercel.app/api?username=PrimoFielding&show_icons=true&hide_title=true&theme=radical" height="150" />
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=PrimoFielding&theme=radical&hide_border=true" />
+
